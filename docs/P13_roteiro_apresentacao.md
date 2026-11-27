@@ -8,7 +8,7 @@ subtitle: "Simulador de Empréstimo – Projeto Integrado P2 – TQS 2026"
 | Tempo | Bloco (item 13.1) | Slides | Apresentador |
 |---|---|---|---|
 | 0:00–1:30 | 1. Sistema, objetivo e escopo | 1–3 | Jonathans David da Silva P Jr |
-| 1:30–3:00 | 2. Riscos e estratégia de teste | 4–5 | Jonathans David da Silva P Jr |
+| 1:30–3:00 | 2. Riscos e estratégia de teste | 4–5 | João Vitor Honório |
 | 3:00–5:30 | 3. Caso manual, evidência e defeito (BUG-001) **+ demonstração ao vivo** | 6–7 | Lucas Soares de Almeida |
 | 5:30–8:30 | 4. Testes automatizados em dois níveis **(demonstração)** | 8–9 | Pedro Henrique Teixeira Moroni |
 | 8:30–10:30 | 5. Aceitação, não funcionais e métricas | 10–11 | Lucas Soares de Almeida (aceitação) e Guilherme de Oliveira Lazari (não funcionais e métricas) |

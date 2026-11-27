@@ -3,7 +3,7 @@ title: "Planejamento, execução e avaliação da qualidade do Simulador de Empr
 subtitle: "Relatório Final – Projeto Integrado P2"
 ---
 
-::: capa
+::: {.capa custom-style="Capa"}
 **UNISAGRADO**
 
 Curso de Ciência da Computação
@@ -16,7 +16,7 @@ Disciplina: Testes e Qualidade de Software
 
 Sistema testado: Simulador de Empréstimo – versão 2.1.0
 
-Integrantes: Jonathans David da Silva P Jr · Lucas Soares de Almeida · Pedro Henrique Teixeira Moroni · Guilherme de Oliveira Lazari
+Integrantes: Jonathans David da Silva P Jr · Lucas Soares de Almeida · Pedro Henrique Teixeira Moroni · Guilherme de Oliveira Lazari · João Vitor Honório
 
 Professor: Prof. Dr. Elvio Gilberto da Silva
 
@@ -28,7 +28,7 @@ Bauru – 2026
 | Item | Informação |
 |---|---|
 | Turma | Ciência da Computação – Turma B |
-| Integrantes e RA | Jonathans David da Silva P Jr – 23110246; Lucas Soares de Almeida – 23210133; Pedro Henrique Teixeira Moroni – 23110956; Guilherme de Oliveira Lazari – 23110982 |
+| Integrantes e RA | Jonathans David da Silva P Jr – 23110246; Lucas Soares de Almeida – 23210133; Pedro Henrique Teixeira Moroni – 23110956; Guilherme de Oliveira Lazari – 23110982; João Vitor Honório – «PREENCHER: RA» |
 | Repositório | https://github.com/tathans-js/simulador-emprestimo |
 | Pipeline (GitHub Actions) | https://github.com/tathans-js/simulador-emprestimo/actions |
 | Defeitos (GitHub Issues) | https://github.com/tathans-js/simulador-emprestimo/issues?q=is%3Aissue |

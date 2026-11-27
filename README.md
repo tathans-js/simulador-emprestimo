@@ -12,8 +12,9 @@ UNISAGRADO · Ciência da Computação · Testes e Qualidade de Software · Prof
 | Lucas Soares de Almeida | 23210133 | Análise e execução manual |
 | Pedro Henrique Teixeira Moroni | 23110956 | Automação de testes |
 | Guilherme de Oliveira Lazari | 23110982 | Qualidade, métricas e CI/CD |
+| João Vitor Honório | «PREENCHER: RA» | «PREENCHER: papel» |
 
-> O manual (item 4.1) prevê duplas ou trios. Um grupo de quatro integrantes depende de autorização expressa do professor.
+> O manual (item 4.1) prevê duplas ou trios. Um grupo de cinco integrantes depende de autorização expressa do professor.
 
 Turma: Ciência da Computação – Turma B
 

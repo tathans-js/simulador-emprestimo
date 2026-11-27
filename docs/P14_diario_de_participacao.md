@@ -17,7 +17,7 @@ subtitle: "Simulador de Empréstimo – Projeto Integrado P2 – TQS 2026"
 | 19/11/2026 | TDD RF-11 (RED/GREEN/REFACTOR) e versão 2.1.0 | Pedro Henrique Teixeira Moroni | Assistente de IA (apoio) | | commits `a44e590`, `263e841`, `ab1b0f7`, `b99bb99` |
 | 19/11/2026 | Ciclo C2 (reteste/regressão), CT-34, sessão exploratória, métricas e documentos | Lucas Soares de Almeida | Guilherme de Oliveira Lazari (métricas); Jonathans David da Silva P Jr (documentos); Assistente de IA (apoio) | | commit `3c50ab2` e seguintes; `docs/` |
 | «PREENCHER» | Execução da aceitação com representante (AC-01 a AC-04) | «PREENCHER» | «representante» | | P09, seção 1.1 |
-| 19/11/2026 | Repositório publicado, pipeline executado no GitHub (falha de ambiente Node 20 corrigida, falha controlada e execução aprovada) e 5 issues registradas | Guilherme de Oliveira Lazari | Jonathans David da Silva P Jr | https://github.com/tathans-js/simulador-emprestimo – links no P11 |
+| 19/11/2026 | Repositório publicado, pipeline executado no GitHub (falha de ambiente Node 20 corrigida, falha controlada e execução aprovada) e 5 issues registradas | Guilherme de Oliveira Lazari | Jonathans David da Silva P Jr |  | https://github.com/tathans-js/simulador-emprestimo – links no P11 |
 | «PREENCHER» | Revisão final, gravação do vídeo e montagem do Drive | «PREENCHER» | | | pasta 14 e 16 |
 
 # 2. Contribuição de cada integrante
@@ -30,6 +30,7 @@ Divisão do trabalho conforme confirmada pelo grupo.
 | Lucas Soares de Almeida (23210133) | Análise e execução manual | Catálogo de 34 casos (CT-01 a CT-34) com partição de equivalência, valor limite, tabela de decisão e estados. Execução dos ciclos C0, C1 e C2 (96 execuções com capturas). Registro dos defeitos BUG-001 a BUG-005 (P07) e das observações exploratórias OBS-01 a OBS-03. Matriz de rastreabilidade e cenários de aceitação AC-01 a AC-04 (P09). |
 | Pedro Henrique Teixeira Moroni (23110956) | Automação de testes | 18 testes unitários das regras, 12 testes de integração da API, coleção Postman (12 requisições, 24 asserções) com Newman e 9 testes Selenium ponta a ponta. Ciclo TDD do RF-11: RED `a44e590`, GREEN `263e841`, REFACTOR `ab1b0f7`. |
 | Guilherme de Oliveira Lazari (23110982) | Qualidade, métricas e CI/CD | Pipeline do GitHub Actions (`ci.yml`) e script local equivalente (falha em `1977789`, aprovação em `b99bb99`). 9 testes não funcionais. Análise de qualidade com ESLint e cobertura (31 → 10 avisos; 92,6% → 93,8% de linhas). Métricas, gráficos e planilhas (P10) e plano de melhoria M-01 a M-07 (P11). |
+| João Vitor Honório («PREENCHER: RA») | «PREENCHER: papel» | «PREENCHER: contribuição» |
 
 # 3. Divisão das pendências até a entrega
 
@@ -37,7 +38,7 @@ Distribuição planejada das tarefas que ainda precisam ser feitas (item 4.2). A
 
 | Tarefa pendente | Responsável | Apoio |
 |---|---|---|
-| Pedir autorização ao professor: grupo de 4 integrantes, mudança v1.0 → v2.0 e ESLint no lugar do SonarQube | Jonathans David da Silva P Jr | todos |
+| Pedir autorização ao professor: grupo de 5 integrantes, mudança v1.0 → v2.0 e ESLint no lugar do SonarQube | Jonathans David da Silva P Jr | todos |
 | ~~Criar o repositório no GitHub e executar o pipeline (falha + correção)~~ – concluído em 19/11/2026 | Guilherme de Oliveira Lazari | Pedro Henrique Teixeira Moroni |
 | ~~Abrir as 5 issues no GitHub com o conteúdo do P07~~ – concluído em 19/11/2026 | Lucas Soares de Almeida | Jonathans David da Silva P Jr |
 | Conduzir a aceitação AC-01 a AC-04 com representante de outro grupo e registrar no P09 | Lucas Soares de Almeida | Guilherme de Oliveira Lazari |
@@ -56,3 +57,5 @@ Integrante 2: Lucas Soares de Almeida (RA 23210133) ______________________ Data:
 Integrante 3: Pedro Henrique Teixeira Moroni (RA 23110956) ______________________ Data: ____/____/________
 
 Integrante 4: Guilherme de Oliveira Lazari (RA 23110982) ______________________ Data: ____/____/________
+
+Integrante 5: João Vitor Honório (RA «PREENCHER: RA») ______________________ Data: ____/____/________
