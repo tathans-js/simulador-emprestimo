@@ -30,7 +30,7 @@ Divisão do trabalho conforme confirmada pelo grupo.
 | Lucas Soares de Almeida (23210133) | Análise e execução manual | Catálogo de 34 casos (CT-01 a CT-34) com partição de equivalência, valor limite, tabela de decisão e estados. Execução dos ciclos C0, C1 e C2 (96 execuções com capturas). Registro dos defeitos BUG-001 a BUG-005 (P07) e das observações exploratórias OBS-01 a OBS-03. Matriz de rastreabilidade e cenários de aceitação AC-01 a AC-04 (P09). |
 | Pedro Henrique Teixeira Moroni (23110956) | Automação de testes | 18 testes unitários das regras, 12 testes de integração da API, coleção Postman (12 requisições, 24 asserções) com Newman e 9 testes Selenium ponta a ponta. Ciclo TDD do RF-11: RED `a44e590`, GREEN `263e841`, REFACTOR `ab1b0f7`. |
 | Guilherme de Oliveira Lazari (23110982) | Qualidade, métricas e CI/CD | Pipeline do GitHub Actions (`ci.yml`) e script local equivalente (falha em `1977789`, aprovação em `b99bb99`). 9 testes não funcionais. Análise de qualidade com ESLint e cobertura (31 → 10 avisos; 92,6% → 93,8% de linhas). Métricas, gráficos e planilhas (P10) e plano de melhoria M-01 a M-07 (P11). |
-| João Vitor Honório («PREENCHER: RA») | «PREENCHER: papel» | «PREENCHER: contribuição» |
+| João Vitor Honório (23111167) | «PREENCHER: papel» | «PREENCHER: contribuição» |
 
 # 3. Divisão das pendências até a entrega
 
@@ -58,4 +58,4 @@ Integrante 3: Pedro Henrique Teixeira Moroni (RA 23110956) _____________________
 
 Integrante 4: Guilherme de Oliveira Lazari (RA 23110982) ______________________ Data: ____/____/________
 
-Integrante 5: João Vitor Honório (RA «PREENCHER: RA») ______________________ Data: ____/____/________
+Integrante 5: João Vitor Honório (RA 23111167) ______________________ Data: ____/____/________

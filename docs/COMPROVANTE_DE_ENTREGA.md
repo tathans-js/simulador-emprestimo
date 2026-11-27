@@ -7,7 +7,7 @@ subtitle: "Testes e Qualidade de Software – UNISAGRADO 2026"
 |---|---|
 | Pasta | P2_TQS_2026_CC-B_SIMULADOR-EMPRESTIMO |
 | Data e hora da entrega | 19/11/2026, ____:____ |
-| Integrantes | Jonathans David da Silva P Jr (23110246); Lucas Soares de Almeida (23210133); Pedro Henrique Teixeira Moroni (23110956); Guilherme de Oliveira Lazari (23110982); João Vitor Honório («PREENCHER: RA») |
+| Integrantes | Jonathans David da Silva P Jr (23110246); Lucas Soares de Almeida (23210133); Pedro Henrique Teixeira Moroni (23110956); Guilherme de Oliveira Lazari (23110982); João Vitor Honório (23111167) |
 | Repositório | https://github.com/tathans-js/simulador-emprestimo |
 
 # Checklist final do grupo (item 16)
@@ -45,4 +45,4 @@ Pedro Henrique Teixeira Moroni (RA 23110956): ______________________________
 
 Guilherme de Oliveira Lazari (RA 23110982): ______________________________
 
-João Vitor Honório (RA «PREENCHER: RA»): ______________________________
+João Vitor Honório (RA 23111167): ______________________________
