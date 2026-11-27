@@ -154,15 +154,17 @@ h1 { color: #b5121b; font-size: 16pt; border-bottom: 2px solid #b5121b; padding-
 h2 { color: #7a0c12; font-size: 13pt; page-break-after: avoid; }
 header#title-block-header h1.title { border: 0; text-align: center; font-size: 18pt; }
 header#title-block-header p.subtitle { text-align: center; color: #555; }
-table { border-collapse: collapse; width: 100%; margin: 8px 0 14px; font-size: 8.3pt; page-break-inside: auto; }
+table { border-collapse: collapse; width: 100%; table-layout: auto; margin: 8px 0 14px; font-size: 8.3pt; page-break-inside: auto; }
 tr { page-break-inside: avoid; }
 th { background: #b5121b; color: #fff; text-align: left; padding: 4px; }
 td { border: 1px solid #ccc; padding: 3px 4px; vertical-align: top; }
 tr:nth-child(even) td { background: #f7f7f7; }
-code { font-size: 8.8pt; background: #f2f2f2; padding: 0 2px; word-break: break-all; }
+code { font-size: 8.8pt; background: #f2f2f2; padding: 0 2px; word-break: normal; overflow-wrap: break-word; }
+.id { white-space: nowrap; }
+td { overflow-wrap: break-word; hyphens: none; }
 pre { background: #f2f2f2; padding: 8px; font-size: 8.8pt; white-space: pre-wrap; }
 blockquote { border-left: 4px solid #b5121b; background: #fbeaea; margin: 10px 0; padding: 6px 12px; }
-img { max-width: 100%; display: block; margin: 8px auto; }
+img { max-width: 100%; max-height: 8.5cm; width: auto; display: block; margin: 8px auto; }
 figure { margin: 10px 0; text-align: center; } figcaption { font-size: 9pt; color: #555; }
 .capa { text-align: center; padding-top: 120px; font-size: 13pt; line-height: 2; }
 .capa p:first-child strong { font-size: 24pt; color: #b5121b; }
@@ -207,12 +209,16 @@ def converter(caminho):
         html = os.path.join(tmp, f"{nome}.html")
         pypandoc.convert_text(md, "html5", format="markdown", outputfile=html,
                               extra_args=extras + toc + ["--standalone", "--embed-resources", "--css", css, "--metadata", f"pagetitle={nome}"])
+        h = open(html, encoding="utf-8").read()
+        # larguras automáticas: remove as larguras fixas de coluna geradas pelo pandoc
+        h = re.sub(r"<colgroup>.*?</colgroup>", "", h, flags=re.S)
+        # identificadores (RF-01, CT-02, BUG-001...) nunca quebram no hífen
+        h = re.sub(r"\b((?:RN?F|CT|UT|IT|E2E|PM|NF|R|AC|BUG|OBS|EX|M)-[A-Z0-9-]+)\b", r'<span class="id">\1</span>', h)
         if relatorio:
-            h = open(html, encoding="utf-8").read()
             m = re.search(r'<nav id="TOC".*?</nav>', h, re.S)
             if m:
                 h = h.replace(m.group(0), "").replace('<div id="sumario-aqui"></div>', '<h1>Sumário</h1>' + re.sub(r'<h2 id="toc-title">.*?</h2>', '', m.group(0)))
-                open(html, "w", encoding="utf-8").write(h)
+        open(html, "w", encoding="utf-8").write(h)
         pdf = os.path.join(SAIDA, f"{nome}.pdf")
         subprocess.run([CHROME, "--headless=new", "--disable-gpu", "--no-pdf-header-footer", f"--print-to-pdf={pdf}", f"file://{html}"],
                        check=True, capture_output=True, timeout=120)
